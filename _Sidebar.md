@@ -13,3 +13,5 @@
 [Viðauki og kóði](https://github.com/KyplerEspiritu/rob2b3u-1/blob/master/skyrsla/appendix.md)
 
 [Heimildaskrá](https://github.com/KyplerEspiritu/rob2b3u-1/blob/master/skyrsla/reference.md)
+
+[Skýrsla](https://github.com/KyplerEspiritu/rob2b3u-1/tree/master/skyrsla)
